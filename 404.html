@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoloUno</title>
+<script>
+  // GitHub Pages doesn't support clean URLs natively,
+  // so we redirect /privacy -> /privacy.html etc.
+  const path = window.location.pathname.replace(/\/$/, '');
+  const pages = ['/privacy', '/support'];
+  if (pages.includes(path)) {
+    window.location.replace(path + '.html');
+  }
+</script>
+<style>
+  body { font-family: -apple-system, sans-serif; background: #FFF8F0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+  .box { text-align: center; }
+  h1 { color: #FF6B6B; }
+  a { color: #FF6B6B; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Página no encontrada</h1>
+  <p><a href="/">Volver a SoloUno</a></p>
+</div>
+</body>
+</html>
